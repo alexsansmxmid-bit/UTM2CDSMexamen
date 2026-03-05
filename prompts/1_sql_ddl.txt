@@ -1,0 +1,7 @@
+Actúa como un Experto en Base de Datos SQL Server. Necesito un script SQL (DDL) para crear las tablas de un sistema de delivery universitario llamado "FoodCampus".
+Restricciones de Arquitectura: Clean Architecture.
+El modelo de datos es Maestro-Detalle e incluye:
+- Catálogo: Restaurante (Id, Nombre [obligatorio], Especialidad, HorarioApertura, HorarioCierre).
+- Maestro: Pedido (IdPedido, IdUsuario, FechaHora, CostoEnvio [no negativo]).
+- Detalle: DetallePedido (IdDetalle, IdPedido, IdPlatillo, Cantidad [estrictamente mayor a 0], Subtotal).
+Genera el script limpio.

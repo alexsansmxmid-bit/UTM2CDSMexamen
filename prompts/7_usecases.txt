@@ -1,0 +1,4 @@
+Actúa como Arquitecto de Software .NET especializado en Clean Architecture. Implementa los Casos de Uso (Application layer) para "FoodCampus".
+Estrictamente prohibido incluir cualquier referencia a la UI (Console) o persistencia de datos (DbContext/Dapper).
+Crea los DTOs necesarios y las clases de servicio (ej. RestauranteService/PedidoService) inyectando las interfaces creadas (IRepository).
+Los flujos de negocio deben usar estas interfaces para registrar y consultar.

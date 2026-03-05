@@ -1,0 +1,3 @@
+Actúa como Desarrollador Backend .NET. Necesito implementar los Mappers o transformadores de objetos para "FoodCampus".
+Crea clases estáticas con métodos de extensión o interfaces/clases de mapeo (ej. usando Mapster o AutoMapper aunque prefiero código manual por el tamaño de la DB).
+Debe permitir transformar desde los modelos de Dapper o Entity Framework de la capa Infrastructure hacia Entidades de la capa Domain, y desde la capa Domain hacia los DTOs que la capa de Application expone a la API (Console).

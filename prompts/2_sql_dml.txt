@@ -1,0 +1,5 @@
+Actúa como un Experto en Base de Datos SQL Server. Necesito un script SQL (DML) para generar información dummy para el sistema de delivery "FoodCampus".
+Restricciones de infraestructura (Somee.com 30MB limit):
+El script debe insertar un máximo de 15 restaurantes en la tabla Restaurante.
+Además, debe incluir unos pocos pedidos históricos en las tablas Maestro (Pedido) y Detalle (DetallePedido) para evitar colapsar la base de datos.
+Asegúrate de cumplir con todas las reglas de negocio (CostoEnvio >= 0, Cantidad > 0).

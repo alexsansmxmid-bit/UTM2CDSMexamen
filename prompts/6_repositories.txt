@@ -1,0 +1,5 @@
+Actúa como Arquitecto de Software. Implementa las Interfaces de Repositorios en la capa Application y sus Implementaciones concretas en la capa Infrastructure para "FoodCampus" usando Clean Architecture.
+El repositorio de Infraestructura debe conectarse a SQL Server usando Entity Framework Core 10 y Dapper para consultas (CQRS-lite).
+Asegúrate de cumplir con los métodos expuestos:
+- `IRestauranteRepository`: Obtener todos, obtener por Id, o guardar.
+- `IPedidoRepository`: Guardar pedido con detalles, consultar pedidos por Usuario.

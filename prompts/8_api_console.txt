@@ -1,0 +1,6 @@
+Actúa como Desarrollador Senior de .NET y C# 14. Desarrolla la capa de Presentación interactiva (Consola/API) para "FoodCampus" en el archivo Program.cs.
+Requisitos:
+- Menú interactivo: registrar un restaurante, consultar restaurantes, registrar un pedido maestro con detalles, y consultar pedidos por usuario.
+- Configuración de Inyección de Dependencias (DI) o sistema de registros usando "genéricos no vinculados" (Unbound generics) con el operador `nameof` (ej. `nameof(IRepository<>)`).
+- Resiliencia y Flujos seguros: La aplicación NO DEBE cerrarse de forma abrupta por errores del usuario (usar `int.TryParse`, capturar excepciones e imprimir mensajes amigables en ROJO).
+- Carga de Infraestructura: Debido a las reglas de Clean Architecture que prohíben referenciar directamente a la capa de Infraestructura en esta capa Consola, carga o registra los repositorios inyectando los servicios desde Application o mediante Reflexión para la implementación de EF Core.

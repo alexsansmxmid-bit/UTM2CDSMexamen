@@ -1,0 +1,5 @@
+Actúa como Desarrollador Backend .NET. Necesito que generes las Clases o Modelos de Dapper para la Base de Datos del sistema "FoodCampus".
+Estas clases deben mapear exactamente a las tablas SQL (Restaurante, Pedido, DetallePedido) y se ubicarán en la capa Infrastructure. 
+Los modelos no deben tener lógica de negocio pura, solo propiedades con los tipos correctos para la persistencia.
+Asegurate de conectarlo con el siguiemte link de la base de datos Somee:
+workstation id=utmsans.mssql.somee.com;packet size=4096;user id=AlexSansUTMMID_SQLLogin_1;pwd=4aox8wshkf;data source=utmsans.mssql.somee.com;persist security info=False;initial catalog=utmsans;TrustServerCertificate=True

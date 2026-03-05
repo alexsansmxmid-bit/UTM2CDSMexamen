@@ -1,0 +1,7 @@
+Actúa como Arquitecto de Software .NET. Necesito crear los objetos de negocio para la capa Domain (Clean Architecture) del sistema "FoodCampus". 
+Lenguaje: C# 14 y .NET 10.
+Entidades requeridas: Restaurante, Pedido, DetallePedido.
+Obligatorio:
+1. Usa la nueva palabra clave `field` de C# 14 en los descriptores de acceso (`set`) para validar las reglas de negocio de manera limpia, sin usar campos de respaldo privados. Ej. `Cantidad` en `DetallePedido` debe ser mayor a 0, `CostoEnvio` en `Pedido` no negativo.
+2. Miembros de extensión (Extension members): Implementa una propiedad de extensión estática para determinar si un restaurante está actualmente abierto basándose en sus campos `HorarioApertura` y `HorarioCierre` (IsRestauranteAbierto).
+La capa Domain no debe tener ninguna dependencia externa.
